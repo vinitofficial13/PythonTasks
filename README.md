@@ -1,6 +1,6 @@
-# CodeAlpha Python Tasks
+# Python Basic Tasks
 
-This repository contains Python projects completed as part of the CodeAlpha Internship.
+This repository contains basic Python projects.
 
 ## Projects Included
 
@@ -25,6 +25,3 @@ A rule-based chatbot that responds to simple user inputs.
 ## Purpose
 These projects demonstrate basic Python programming concepts and real-world applications.
 
----
-
-Developed as part of CodeAlpha Internship
